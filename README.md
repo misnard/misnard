@@ -1,9 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/cover-dark.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cover-dark.jpg">
-    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/cover-light.webp">
-    <img src="./assets/cover-light.jpg" alt="Maher Isnard (@misnard) · AI &amp; Software Engineer" width="100%">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/cover.svg">
+    <img src="./assets/cover.jpg" alt="Maher Isnard (@misnard) · AI &amp; Software Engineer" width="100%">
   </picture>
 </p>
 
