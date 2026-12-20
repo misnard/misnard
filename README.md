@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-I’m **Maher Isnard**. At **Pictarine**, I work on a Mac app my teammates use to try out iOS and Android prototypes. I also build the APIs that coordinate coding agents and the infrastructure that tests their changes.
+I’m **Maher Isnard**. At **Pictarine**, I build the APIs that coordinate coding agents and work on a Mac app my teammates use to try out iOS and Android prototypes.
 
 <p>
   <a href="https://github.com/misnard/session-audit">
@@ -18,10 +18,30 @@ I’m **Maher Isnard**. At **Pictarine**, I work on a Mac app my teammates use t
   </a>
 </p>
 
-I wrote [**session-audit**](https://github.com/misnard/session-audit) to find out which instructions I keep repeating in Claude Code. It reads a sample of my sessions and shows me where I had to step in.
+I wrote [**session-audit**](https://github.com/misnard/session-audit) to see which instructions I keep repeating in Claude Code and where I still have to step in.
 
-### Side projects
+<p>
+  <a href="https://github.com/misnard/misnard/blob/main/measurements.md#simulator-cleanup">
+  <picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/stackbrd-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stackbrd-dark.png">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/stackbrd-light.svg">
+  <img src="./assets/stackbrd-light.png" alt="Stackbrd checks whether a saved trail appears in the list." width="100%">
+  </picture>
+  </a>
+</p>
 
-**Stackbrd** runs mobile tests and records each step. While testing four iOS simulators on one Mac, I noticed I was rebooting devices I was about to delete. Restoring their settings on disk [cut cleanup from 70 seconds to 11](https://github.com/misnard/misnard/blob/main/measurements.md#simulator-cleanup).
+I built **Stackbrd** to replay mobile tests. I caught it rebooting four simulators just to delete them. Skipping that step [cut cleanup from 70 seconds to 11](https://github.com/misnard/misnard/blob/main/measurements.md#simulator-cleanup).
 
-I fine-tuned Qwen3-0.6B for my **offline Android notebook**. The app sorted [74 of 80 synthetic French notes](https://github.com/misnard/misnard/blob/main/measurements.md#sorting-notes) correctly. It still filed “Garage closed on Wednesday afternoons” as a task.
+<p>
+  <a href="https://github.com/misnard/misnard/blob/main/measurements.md#sorting-notes">
+  <picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/notebook-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/notebook-dark.png">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/notebook-light.svg">
+  <img src="./assets/notebook-light.png" alt="An Android notebook splits a sentence into two tasks. Only the call is due tomorrow." width="100%">
+  </picture>
+  </a>
+</p>
+
+I fine-tuned **Qwen3-0.6B** for an offline Android notebook. The app sorted [74 of 80 synthetic French notes](https://github.com/misnard/misnard/blob/main/measurements.md#sorting-notes) correctly. It still filed “Garage closed on Wednesday afternoons” as a task.
