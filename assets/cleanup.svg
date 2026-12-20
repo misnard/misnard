@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="80" viewBox="0 0 520 80" role="img">
+  <title>Time to release four iOS simulators</title>
+  <desc>Each segment is one simulator, in release order. Before, 69.67 seconds. After, 11.03 seconds.</desc>
+  <style>
+    text { font: 19px -apple-system, system-ui, sans-serif; fill: #24292f; font-variant-numeric: tabular-nums }
+    .accent { fill: #00796b }
+    .neutral { fill: #667886 }
+    .faint { fill: #d7dfe4 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3 }
+      .accent { fill: #68e4c9 }
+      .neutral { fill: #a1b5c3 }
+      .faint { fill: #374554 }
+    }
+  </style>
+  <text x="0" y="25" text-anchor="start">Before</text>
+  <text x="519" y="25" text-anchor="end">69.67 s</text>
+  <rect class="neutral" x="78.0" y="10" width="71.597" height="19" rx="1" />
+  <rect class="neutral" x="150.669" y="10" width="106.781" height="19" rx="1" />
+  <rect class="neutral" x="258.516" y="10" width="87.541" height="19" rx="1" />
+  <rect class="neutral" x="347.119" y="10" width="82.394" height="19" rx="1" />
+  <text x="0" y="61" text-anchor="start">After</text>
+  <text x="519" y="61" text-anchor="end">11.03 s</text>
+  <rect class="accent" x="78.0" y="46" width="8.532" height="19" rx="1" />
+  <rect class="accent" x="87.592" y="46" width="9.693" height="19" rx="1" />
+  <rect class="accent" x="98.352" y="46" width="9.411" height="19" rx="1" />
+  <rect class="accent" x="108.829" y="46" width="23.992" height="19" rx="1" />
+</svg>

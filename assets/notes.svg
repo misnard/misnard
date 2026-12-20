@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="144" viewBox="0 0 520 144" role="img">
+  <title>Exact matches on 80 synthetic notes</title>
+  <desc>One square per note, in the same order on both sides. The baseline matched 51 notes. The full pipeline matched 74.</desc>
+  <style>
+    text { font: 19px -apple-system, system-ui, sans-serif; fill: #24292f; font-variant-numeric: tabular-nums }
+    .accent { fill: #00796b }
+    .neutral { fill: #667886 }
+    .faint { fill: #d7dfe4 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3 }
+      .accent { fill: #68e4c9 }
+      .neutral { fill: #a1b5c3 }
+      .faint { fill: #374554 }
+    }
+  </style>
+  <text x="0" y="20" text-anchor="start">Original</text>
+  <text x="248" y="20" text-anchor="end">51/80</text>
+  <rect class="neutral" x="0.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="15.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="31.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="46.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="62.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="77.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="93.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="108.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="124.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="139.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="155.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="170.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="186.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="201.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="217.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="232.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="0.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="15.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="31.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="46.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="62.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="77.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="93.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="108.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="124.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="139.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="155.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="170.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="186.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="201.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="217.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="232.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="0.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="15.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="31.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="46.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="62.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="77.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="93.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="108.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="124.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="139.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="155.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="170.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="186.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="201.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="217.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="232.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="0.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="15.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="31.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="46.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="62.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="77.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="93.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="108.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="124.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="139.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="155.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="170.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="186.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="201.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="217.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="232.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="0.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="15.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="31.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="46.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="62.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="77.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="93.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="108.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="124.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="139.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="155.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="170.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="186.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="201.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="217.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="neutral" x="232.5" y="116" width="12.5" height="12.5" rx="1" />
+  <text x="270" y="20" text-anchor="start">With Qwen</text>
+  <text x="518" y="20" text-anchor="end">74/80</text>
+  <rect class="faint" x="270.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="285.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="301.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="316.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="332.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="347.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="363.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="378.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="394.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="409.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="425.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="440.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="456.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="471.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="487.0" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="502.5" y="36" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="270.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="285.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="301.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="316.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="332.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="347.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="363.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="378.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="394.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="409.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="425.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="440.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="456.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="471.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="487.0" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="502.5" y="56" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="270.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="285.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="301.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="316.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="332.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="347.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="363.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="378.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="394.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="409.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="425.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="440.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="456.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="471.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="487.0" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="502.5" y="76" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="270.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="285.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="301.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="faint" x="316.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="332.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="347.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="363.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="378.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="394.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="409.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="425.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="440.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="456.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="471.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="487.0" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="502.5" y="96" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="270.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="285.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="301.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="316.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="332.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="347.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="363.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="378.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="394.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="409.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="425.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="440.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="456.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="471.5" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="487.0" y="116" width="12.5" height="12.5" rx="1" />
+  <rect class="accent" x="502.5" y="116" width="12.5" height="12.5" rx="1" />
+</svg>
